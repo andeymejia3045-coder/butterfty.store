@@ -197,6 +197,9 @@ const MI = {
   lento:   '2 a 4 días laborables',
   ciudades:'Guayaquil, Quito, Cuenca, Manta, Machala y Ambato',
   garantia:'30 días',
+  marca:   'Revlon',
+  regalo:  'sérum de pestañas y cejas',
+  regaloV: '$15',
 };
 
 /* =========================================================================
@@ -209,22 +212,27 @@ const RESPUESTAS = [
 {c:'Saludos', t:'Saludo inicial', m:
 `¡Hola{nombre}! 😊 Bienvenida a ${MI.tienda}.
 
-Te escribo del Cepillo, Secador y Aplanchador 3 en 1 PRO: seca, alisa y da volumen en un solo paso, en unos 10 minutos.
+Te escribo del Cepillo, Secador y Aplanchador ${MI.marca} 3 en 1 PRO: seca, alisa y da volumen en un solo paso, en unos 10 minutos.
+
+Y ahora mismo va con un *${MI.regalo} de REGALO* 🎁
 
 ¿Te cuento el precio y cómo funciona?`},
 
 {c:'Saludos', t:'Responde a "hola"', m:
 `¡Hola{nombre}! 👋 Con gusto te ayudo.
 
-¿Qué te gustaría saber del cepillo? Puedo contarte del precio, cómo funciona, o cómo es la entrega.`},
+¿Qué te gustaría saber del cepillo ${MI.marca}? Puedo contarte del precio, cómo funciona, o cómo es la entrega.
+
+Ah, y ahora va con un *${MI.regalo} gratis* 🎁`},
 
 {c:'Saludos', t:'Cuando solo escriben "info" o "precio"', m:
 `¡Hola{nombre}! Te paso toda la info 👇
 
-🌸 *Cepillo, Secador y Aplanchador 3 en 1 PRO*
+🌸 *Cepillo, Secador y Aplanchador ${MI.marca} 3 en 1 PRO*
 Seca, alisa y da volumen en una sola pasada.
 
 💰 Precio: *${MI.precio}* (antes ${MI.antes})
+🎁 *GRATIS: ${MI.regalo}* (vale ${MI.regaloV})
 🚚 Envío *GRATIS* a todo el Ecuador
 💵 Pagas *cuando lo recibes*, en efectivo
 🛡️ Garantía de ${MI.garantia}
@@ -247,16 +255,18 @@ Mientras tanto puedes ver el producto aquí: ${MI.link}`},
 
 Antes estaba en ${MI.antes}, así que ahorras un 40%.
 
+Y además te llevas un *${MI.regalo} totalmente GRATIS* 🎁 (vale ${MI.regaloV} aparte)
+
 Y lo mejor: *pagas cuando lo recibes en tu casa*. No adelantas nada.`},
 
 {c:'Precio', t:'Packs de 2 y 3 (para que compre más)', m:
 `Te cuento las opciones{nombre} 👇
 
-1️⃣ *1 cepillo* → ${MI.precio}
-2️⃣ *2 cepillos* → ${MI.pack2} (ahorras $15)
-3️⃣ *3 cepillos* → ${MI.pack3} (ahorras $30)
+1️⃣ *1 cepillo* → ${MI.precio} + 1 sérum gratis 🎁
+2️⃣ *2 cepillos* → ${MI.pack2} (ahorras $15) + 2 sérums gratis 🎁🎁
+3️⃣ *3 cepillos* → ${MI.pack3} (ahorras $30) + 3 sérums gratis 🎁🎁🎁
 
-Muchas clientas llevan dos: uno para ellas y uno de regalo. Sale mucho más barato por unidad.
+Muchas clientas llevan dos: uno para ellas y uno de regalo. Sale mucho más barato por unidad, y el ${MI.regalo} va por cada cepillo.
 
 ¿Cuál te preparo?`},
 
@@ -267,12 +277,16 @@ Un alisado en salón cuesta entre $15 y $25, y dura poco. Si vas dos veces al me
 
 Este cepillo son ${MI.precio} *una sola vez* y lo usas todos los días por años. Se paga solo en la primera semana.
 
+Y encima va con el *${MI.regalo} de regalo* 🎁, que solo ese vale ${MI.regaloV}.
+
 Además pagas al recibirlo, así que no arriesgas nada.`},
 
 {c:'Precio', t:'Pide descuento', m:
 `{nombre} el precio ya está con el 40% de descuento (de ${MI.antes} bajó a ${MI.precio}) y el envío va gratis, así que no puedo bajarlo más 🙏
 
-Pero sí te puedo dar una mejor opción: si llevas *2 cepillos* te sale en ${MI.pack2}, o sea que el segundo te queda a mitad de precio.
+Pero acuérdate que ya va incluido el *${MI.regalo} gratis* 🎁, que vale ${MI.regaloV} aparte. Sumando eso ya estás recibiendo bastante más de lo que pagas.
+
+Y si quieres estirar más el dólar: si llevas *2 cepillos* te sale en ${MI.pack2}, o sea que el segundo te queda a mitad de precio.
 
 ¿Te interesa esa?`},
 
@@ -286,7 +300,7 @@ Si prefieres pagar al recibir, también se puede, sin ningún recargo.`},
 {c:'Precio', t:'"¿Hay más barato?"', m:
 `Es el precio más bajo que manejo{nombre} 😊
 
-Ojo con los que venden más baratos: suelen ser copias de menos vatios que se calientan mal y maltratan el pelo. El mío es de 1000 W con recubrimiento cerámico y viene con garantía de ${MI.garantia}.
+Ojo con los que venden más baratos: suelen ser copias de menos vatios que se calientan mal y maltratan el pelo. El mío es *${MI.marca} original*, de 1000 W con recubrimiento cerámico, garantía de ${MI.garantia}, y encima con el ${MI.regalo} de regalo 🎁.
 
 Prefiero venderte algo que sí te funcione y que vuelvas, no algo barato que te decepcione.`},
 
@@ -358,7 +372,7 @@ En 10 minutos quedas lista ✨`},
 📦 Incluye manual en español y caja de regalo`},
 
 {c:'Producto', t:'¿Es original?', m:
-`Sí{nombre} ✅ Es producto original, no una copia.
+`Sí{nombre} ✅ Es *${MI.marca} original*, no una copia.
 
 Te lo entrego en su caja sellada con su manual. Puedes *revisarlo delante del mensajero antes de pagar*, y si algo no te cuadra, no lo recibes.
 
@@ -556,6 +570,48 @@ ${MI.link}
 
 Si más adelante te decides, escríbeme con confianza. ¡Que tengas un lindo día! 🌸`},
 
+/* -------------------------------- REGALO ------------------------------- */
+{c:'Regalo', t:'¿El sérum es de verdad gratis?', m:
+`Sí{nombre}, totalmente gratis 🎁 No es cobro escondido ni tienes que pagar nada extra.
+
+Por cada cepillo ${MI.marca} que llevas te va un *${MI.regalo}* sin costo, y viene en la misma caja.
+
+Es una promoción por lanzamiento, mientras dure el stock.`},
+
+{c:'Regalo', t:'¿Qué es el sérum / qué hace?', m:
+`Es un *${MI.regalo}*{nombre} ✨
+
+Ayuda a que las pestañas y las cejas se vean más largas, gruesas y pobladas. Se aplica de noche y con uso constante se empieza a notar la diferencia.
+
+Es el combo perfecto: el cepillo te arregla el cabello y el sérum te arregla la mirada 😍
+
+Y en tu pedido va *gratis*, vale ${MI.regaloV} aparte.`},
+
+{c:'Regalo', t:'Cómo se usa el sérum', m:
+`Súper fácil{nombre} 👇
+
+1️⃣ Lávate la cara y quítate todo el maquillaje
+2️⃣ En la noche, antes de dormir
+3️⃣ Pasa el aplicador por la línea de las pestañas, como si fuera delineador
+4️⃣ Para las cejas, aplícalo en toda la ceja
+5️⃣ Déjalo actuar toda la noche
+
+Úsalo todos los días sin fallar. Los resultados se empiezan a ver entre la tercera y cuarta semana ✨`},
+
+{c:'Regalo', t:'¿El regalo viene en los packs?', m:
+`Sí{nombre} 🎁 Va *un sérum por cada cepillo*:
+
+1️⃣ 1 cepillo → 1 sérum gratis
+2️⃣ 2 cepillos → 2 sérums gratis
+3️⃣ 3 cepillos → 3 sérums gratis
+
+Por eso muchas clientas se llevan el pack de 2: uno para ellas y uno de regalo, y les quedan dos sérums 😍`},
+
+{c:'Regalo', t:'¿Hasta cuándo dura la promoción?', m:
+`Va por *stock limitado*{nombre} ⏰ No tengo fecha fija, dura hasta que se acaben los sérums.
+
+Si haces tu pedido ahora te garantizo el tuyo. ¿Te lo aparto?`},
+
 /* ------------------------------- CIERRE -------------------------------- */
 {c:'Cierre', t:'Pedir los datos del pedido', m:
 `¡Excelente decisión{nombre}! 🎉
@@ -569,12 +625,15 @@ Para despacharlo mándame estos datos:
 🏠 Dirección completa (calles, número de casa, sector)
 🗺️ Alguna referencia para el mensajero
 
-Y me confirmas: ¿pago contra entrega o transferencia?`},
+Y me confirmas: ¿pago contra entrega o transferencia?
+
+(Tu *${MI.regalo}* de regalo va incluido en la misma caja 🎁)`},
 
 {c:'Cierre', t:'Confirmar el pedido', m:
 `¡Listo{nombre}! ✅ Tu pedido queda registrado.
 
-📦 Cepillo, Secador y Aplanchador 3 en 1 PRO
+📦 Cepillo, Secador y Aplanchador ${MI.marca} 3 en 1 PRO
+🎁 + ${MI.regalo} de REGALO
 💰 Total: ${MI.precio} (envío gratis)
 💵 Pagas al recibir, en efectivo
 
@@ -582,6 +641,8 @@ Te escribo por aquí cuando salga a ruta. ¡Gracias por confiar en ${MI.tienda}!
 
 {c:'Cierre', t:'Últimas unidades (urgencia)', m:
 `{nombre} te cuento que me quedan *pocas unidades* de este lote ⏰
+
+Y los *${MI.regalo}* de regalo también se me están acabando, esos sí son bien limitados 🎁
 
 Como no adelantas nada, te lo puedo reservar ahora y decides cuando lo tengas en la mano.
 
@@ -592,6 +653,8 @@ Como no adelantas nada, te lo puedo reservar ahora y decides cuando lo tengas en
 
 ${MI.link}
 
+Ahí verás el *${MI.regalo} de regalo* que va incluido 🎁
+
 Ahí mismo puedes hacer tu pedido, o si prefieres me das los datos por aquí y yo lo registro.`},
 
 /* ------------------------------ POSTVENTA ------------------------------ */
@@ -600,7 +663,9 @@ Ahí mismo puedes hacer tu pedido, o si prefieres me das los datos por aquí y y
 
 Llega en ${MI.rapido}. El mensajero te llama antes de llegar.
 
-Ten listos los ${MI.precio} en efectivo 💵 Y recuerda: revísalo antes de pagar.`},
+Ten listos los ${MI.precio} en efectivo 💵 Y recuerda: revísalo antes de pagar.
+
+Tu *${MI.regalo}* va dentro de la caja 🎁`},
 
 {c:'Postventa', t:'Confirmar que llegó bien', m:
 `¡Hola{nombre}! 😊 ¿Ya recibiste tu cepillo?
