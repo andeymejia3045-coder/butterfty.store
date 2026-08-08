@@ -170,7 +170,7 @@ const CONTENIDO = {
       icono: 'hoja',
       contenido:
         '<ul>' +
-        '<li><strong>Función 3 en 1:</strong> seca, alisa y da volumen en una sola pasada.</li>' +
+        '<li><strong>Función 4 en 1:</strong> seca, alisa, desenreda y da volumen en una sola pasada.</li>' +
         '<li><strong>Potencia:</strong> 1000 W de aire caliente profesional.</li>' +
         '<li><strong>Tecnología:</strong> revestimiento cerámico con iones que reduce el frizz.</li>' +
         '<li><strong>Controles:</strong> 3 niveles de temperatura y 2 de velocidad, más aire frío.</li>' +

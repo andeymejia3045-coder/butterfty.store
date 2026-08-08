@@ -26,8 +26,8 @@
      /cepillo.*secador.*aplanchador/i.test(CONFIG.producto.nombre),
      CONFIG.producto.nombre);
   ok('Precio actual $29.99', $('#precioAhora').textContent.includes('29.99'));
-  ok('Precio anterior $50.00', $('#precioAntes').textContent.includes('50.00'));
-  ok('Descuento del 40 %', $('#insigniaAhorro').textContent === 'AHORRA UN 40%');
+  ok('Precio anterior $60.00', $('#precioAntes').textContent.includes('60.00'));
+  ok('Descuento del 50 %', $('#insigniaAhorro').textContent === 'AHORRA UN 50%');
   ok('La galería tiene todas las imágenes configuradas',
      $$('.galeria__slide').length === CONFIG.producto.galeria.length,
      $$('.galeria__slide').length + ' de ' + CONFIG.producto.galeria.length);
