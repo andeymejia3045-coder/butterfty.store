@@ -455,7 +455,7 @@
         '<div class="cajon__vacio">' +
         ICO.carrito +
         '<p><strong>Tu carrito está vacío</strong></p>' +
-        '<p style="font-size:var(--t-sm);margin-top:8px">Añade el cepillo y aprovecha el 40 % de descuento.</p>' +
+        '<p style="font-size:var(--t-sm);margin-top:8px">Añade el cepillo y aprovecha el 50 % de descuento.</p>' +
         '</div>';
       pie.innerHTML =
         '<button class="btn btn--fantasma btn--bloque" data-cerrar-cajon>Seguir viendo</button>';
