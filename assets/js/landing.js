@@ -781,7 +781,7 @@
           brand: { '@type': 'Brand', name: P.marca },
           image: [base + P.imagenPrincipal],
           description:
-            'Cepillo, secador y aplanchador 3 en 1. Seca, alisa y da volumen en un solo paso con tecnología cerámica y 1000 W de potencia.',
+            'Cepillo, secador y aplanchador 4 en 1. Seca, alisa, desenreda y da volumen en un solo paso con tecnología cerámica y 1000 W de potencia.',
           aggregateRating: {
             '@type': 'AggregateRating',
             ratingValue: P.rating,

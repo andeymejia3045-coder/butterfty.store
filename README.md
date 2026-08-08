@@ -1,4 +1,4 @@
-# Butterfly — Cepillo, Secador y Aplanchador 3 en 1
+# Butterfly — Cepillo, Secador y Aplanchador 4 en 1
 
 Tienda de un solo producto, lista para vender. Funciona en cualquier hosting
 (incluso gratis), no necesita servidor, base de datos ni instalar nada.
@@ -255,7 +255,7 @@ oferta: {
 _Tienda Butterfly_
 
 *PRODUCTOS*
-• 1 x Cepillo, Secador y Aplanchador 3 en 1 (Pack de 2 unidades) — $49.99
+• 1 x Cepillo, Secador y Aplanchador 4 en 1 (Pack de 2 unidades) — $49.99
 
 *TOTALES*
 Subtotal: $49.99
@@ -433,8 +433,8 @@ En `assets/css/styles.css`, las primeras líneas:
 Busca `BUTTER<span>FLY</span>` en los tres archivos `.html` y cámbialo. También
 el campo `tienda.nombre` en `config.js` y el `<title>` de cada página.
 
-**¿Por qué el producto dice LISAPRO y la tienda Butterfly?**
-Porque son dos cosas distintas: **Butterfly** es tu tienda y **LISAPRO** es la
+**¿Por qué el producto dice Revlon y la tienda Butterfly?**
+Porque son dos cosas distintas: **Butterfly** es tu tienda y **Revlon** es la
 marca impresa en el cepillo y en su caja. Así lo verá la clienta cuando le
 llegue el paquete, y por eso las imágenes del producto conservan ese nombre. Si
 algún día vendes el cepillo con tu propia marca, reemplaza las imágenes de
