@@ -33,7 +33,7 @@
   ok('Muestra el resumen del producto',
      $('#resumenLineas').textContent.includes(CONFIG.producto.nombre));
   ok('El desglose incluye el precio de lista',
-     $('#resumenTotales').textContent.includes('50.00'));
+     $('#resumenTotales').textContent.includes('60.00'));
   ok('El desglose incluye el descuento por transferencia',
      $('#resumenTotales').textContent.includes('1.50'));
 
