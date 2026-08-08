@@ -51,7 +51,7 @@
      $('#mailPie').textContent.includes('corpusenigma4@gmail.com'),
      $('#mailPie').textContent);
   ok('Ya no queda el nombre de la marca anterior en el texto visible',
-     !document.body.textContent.includes('LISAPRO Ecuador'));
+     !document.body.textContent.includes('Revlon Ecuador'));
 
   /* ---------- Bloque de la asesora ---------- */
   ok('El bloque de la asesora aparece al inicio', !!$('.asesora'));

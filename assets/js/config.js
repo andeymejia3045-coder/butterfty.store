@@ -66,8 +66,8 @@ const CONFIG = {
     nombreCorto: 'Cepillo 4 en 1 PRO',
     subtitulo:
       'Logra un acabado de salón en minutos con <strong>menos daño</strong> para tu cabello.',
-    sku: 'LSP-3EN1-001',
-    marca: 'LISAPRO',
+    sku: 'RVL-4EN1-001',
+    marca: 'Revlon',
     precio: 29.99,
     precioAntes: 60.0,
     rating: 4.9,

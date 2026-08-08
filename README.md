@@ -433,8 +433,8 @@ En `assets/css/styles.css`, las primeras líneas:
 Busca `BUTTER<span>FLY</span>` en los tres archivos `.html` y cámbialo. También
 el campo `tienda.nombre` en `config.js` y el `<title>` de cada página.
 
-**¿Por qué el producto dice LISAPRO y la tienda Butterfly?**
-Porque son dos cosas distintas: **Butterfly** es tu tienda y **LISAPRO** es la
+**¿Por qué el producto dice Revlon y la tienda Butterfly?**
+Porque son dos cosas distintas: **Butterfly** es tu tienda y **Revlon** es la
 marca impresa en el cepillo y en su caja. Así lo verá la clienta cuando le
 llegue el paquete, y por eso las imágenes del producto conservan ese nombre. Si
 algún día vendes el cepillo con tu propia marca, reemplaza las imágenes de
