@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Momentum — Personal Discipline System</title>
+    <meta
+      name="description"
+      content="A private, offline-first habit tracker with Life Score, XP, levels, streaks and analytics. All data stays on your device."
+    />
+    <meta name="theme-color" content="#0A0B0D" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Momentum" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/components.css" />
+    <link rel="stylesheet" href="./styles/pages.css" />
+
+    <script>
+      /* Apply the stored theme before first paint so there is no flash.
+         Kept inline and tiny on purpose — it must run before CSS paints. */
+      (function () {
+        try {
+          var theme = localStorage.getItem('momentum.theme') || 'dark';
+          var motion = localStorage.getItem('momentum.motion') || 'system';
+          var resolved =
+            theme === 'system'
+              ? window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark'
+              : theme;
+          var root = document.documentElement;
+          root.setAttribute('data-theme', resolved);
+          root.setAttribute('data-motion', motion);
+          root.style.colorScheme = resolved;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta)
+            meta.setAttribute('content', resolved === 'light' ? '#F5F6F8' : '#0A0B0D');
+        } catch (error) {
+          /* Defaults in the markup are already correct. */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>
+      <p style="padding: 24px; font-family: sans-serif">
+        Momentum needs JavaScript. It runs entirely on your device — nothing is sent
+        anywhere.
+      </p>
+    </noscript>
+    <script type="module" src="./dist/main.js"></script>
+  </body>
+</html>

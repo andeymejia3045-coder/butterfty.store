@@ -1,0 +1,53 @@
+{
+  "name": "Momentum — Personal Discipline System",
+  "short_name": "Momentum",
+  "description": "Private, offline-first habit tracker with Life Score, XP, levels, streaks and analytics. All data stays on your device.",
+  "id": "momentum-personal",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0A0B0D",
+  "theme_color": "#0A0B0D",
+  "categories": ["productivity", "lifestyle", "health"],
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today",
+      "short_name": "Today",
+      "url": "./#/today"
+    },
+    {
+      "name": "Progress",
+      "short_name": "Progress",
+      "url": "./#/progress"
+    },
+    {
+      "name": "Calendar",
+      "short_name": "Calendar",
+      "url": "./#/calendar"
+    }
+  ]
+}

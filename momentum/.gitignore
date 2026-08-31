@@ -1,0 +1,8 @@
+# Build scratch for the Node test suite
+.testbuild/
+
+# Never used, but keep it out if anyone ever adds a dependency
+node_modules/
+
+# OS noise
+.DS_Store
